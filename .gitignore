@@ -1,0 +1,7 @@
+build/
+.cache/
+*.o
+*.obj
+.vscode/
+.idea/
+CMakeUserPresets.json
