@@ -57,7 +57,7 @@ is fetched automatically the first time you configure (via
 `FetchContent`) — no manual install needed.
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/anurag6202/verlet-cloth.git
 cd verlet-cloth
 cmake -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --config Release
